@@ -1,50 +1,59 @@
 {
-  "updated": "2026-12-08T12:32:34.583Z",
-  "count": 34,
+  "updated": "2026-12-08T23:44:36.078Z",
+  "count": 36,
   "events": [
     {
-      "id": "adeb5b2eda65342f788980df7849e75f",
+      "id": "e49fca69cb74517590a3aaddb4a6000b",
+      "type": "military_mobilisation",
+      "headline": "French soldiers deployed to Channel for first time after weekend surge sees record 823 migrants cross in single day",
+      "country": "IRL",
+      "target": "GBR",
+      "timestamp": "2026-12-08 11:43:57",
+      "severity": "high"
+    },
+    {
+      "id": "04f2777eeb0bd1b58bd5272247fb0d5f",
       "type": "diplomacy",
-      "headline": "8th December in History",
-      "country": "IND",
-      "target": null,
-      "timestamp": "2026-12-08 00:30:49",
+      "headline": "Israeli minister: Trump urged Eisenkot to hold off on forming gov’t in order to strike Iran",
+      "country": "EGY",
+      "target": "ISR",
+      "timestamp": "2026-12-08 11:43:50",
       "severity": "medium"
     },
     {
-      "id": "3fc72eeb4dcf78449a086e24f5fd83f6",
+      "id": "0ce56a020efffafe31a37616ae663fa2",
       "type": "diplomacy",
-      "headline": "Longest-Serving Jewish Member of Congress Accuses Israel of 'Genocide'",
-      "country": "ISR",
+      "headline": "Far-Right AfD’s Ulrich Siegmund elected Premier in Germany’s Saxony-Anhalt",
+      "country": "QAT",
+      "target": "DEU",
+      "timestamp": "2026-12-08 11:43:48",
+      "severity": "medium"
+    },
+    {
+      "id": "7faa961916624effd4e3158052ed5c17",
+      "type": "trade",
+      "headline": "Europe and Defense Space Capabilities",
+      "country": "FRA",
       "target": "USA",
-      "timestamp": "2026-12-08 00:30:09",
+      "timestamp": "2026-12-08 11:43:43",
       "severity": "critical"
     },
     {
-      "id": "617dc9126fc80d6575431d8ce3dffba4",
+      "id": "5acbea8cb014c3433d74b542b804b3b0",
       "type": "military_mobilisation",
-      "headline": "Navy Promises to Recover More Killed in Pearl Harbor Attack, IDs 2 USS Arizona Sailors",
-      "country": "USA",
-      "target": null,
-      "timestamp": "2026-12-08 00:30:01",
+      "headline": "State Duma warns Europe’s parliaments about consequences of attack on Russia",
+      "country": "RUS",
+      "target": "USA",
+      "timestamp": "2026-12-08 11:43:35",
       "severity": "critical"
     },
     {
-      "id": "f508b58956df3fc0c7fbd64d3c136a5d",
+      "id": "00021ffce2f5af786b90c38576ab8a56",
       "type": "military_mobilisation",
-      "headline": "From red scare to red carpet",
-      "country": "PAK",
-      "target": "AFG",
-      "timestamp": "2026-12-08 00:29:57",
-      "severity": "critical"
-    },
-    {
-      "id": "2b8f202c9d56375be218c4e9b58e59fb",
-      "type": "diplomacy",
-      "headline": "Egypt warns that escalation along Sudan’s eastern border threatens regional and international peace",
-      "country": "TUR",
-      "target": "EGY",
-      "timestamp": "2026-12-08 00:29:39",
+      "headline": "Wall Street’s New 23-Hour Trading Day",
+      "country": "PRK",
+      "target": "UKR",
+      "timestamp": "2026-12-08 11:42:50",
       "severity": "critical"
     },
     {
@@ -54,7 +63,7 @@
       "severity": "critical",
       "headline": "Ongoing Russia–Ukraine armed conflict",
       "id": "known-0",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "military_mobilisation",
@@ -63,7 +72,7 @@
       "severity": "critical",
       "headline": "Israel–Palestine military operations in Gaza",
       "id": "known-1",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "military_mobilisation",
@@ -72,7 +81,7 @@
       "severity": "high",
       "headline": "Israel–Hezbollah cross-border conflict in Lebanon",
       "id": "known-2",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "military_mobilisation",
@@ -81,7 +90,7 @@
       "severity": "high",
       "headline": "Israeli military strikes on targets in Syria",
       "id": "known-3",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "military_mobilisation",
@@ -90,7 +99,7 @@
       "severity": "high",
       "headline": "Israel–Houthi exchange of strikes via Yemen",
       "id": "known-4",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "military_mobilisation",
@@ -99,7 +108,7 @@
       "severity": "high",
       "headline": "Iran–Israel strategic military confrontation",
       "id": "known-5",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "military_mobilisation",
@@ -108,7 +117,7 @@
       "severity": "high",
       "headline": "US military operations and sanctions against Iran",
       "id": "known-6",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "military_mobilisation",
@@ -117,7 +126,7 @@
       "severity": "high",
       "headline": "US airstrikes on Houthi positions in Yemen",
       "id": "known-7",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "invasion",
@@ -126,7 +135,7 @@
       "severity": "critical",
       "headline": "Sudan civil war — RSF vs SAF armed conflict",
       "id": "known-8",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "invasion",
@@ -135,7 +144,7 @@
       "severity": "critical",
       "headline": "Myanmar civil war — junta vs resistance forces",
       "id": "known-9",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "military_mobilisation",
@@ -144,7 +153,7 @@
       "severity": "high",
       "headline": "Ethiopia–Eritrea border tensions persist",
       "id": "known-10",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "military_mobilisation",
@@ -153,7 +162,7 @@
       "severity": "high",
       "headline": "Somalia–Ethiopia tensions over Somaliland port deal",
       "id": "known-11",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "military_mobilisation",
@@ -162,7 +171,16 @@
       "severity": "high",
       "headline": "DR Congo–Rwanda conflict over M23 militia in eastern DRC",
       "id": "known-12",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "timestamp": "2026-12-08T23:44:36.077Z"
+    },
+    {
+      "type": "military_mobilisation",
+      "country": "PAK",
+      "target": "AFG",
+      "severity": "medium",
+      "headline": "Pakistan–Afghanistan cross-border military operations",
+      "id": "known-13",
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "military_mobilisation",
@@ -170,8 +188,8 @@
       "target": "TWN",
       "severity": "high",
       "headline": "China–Taiwan strait military posturing",
-      "id": "known-13",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "id": "known-14",
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "military_mobilisation",
@@ -179,8 +197,8 @@
       "target": "PHL",
       "severity": "medium",
       "headline": "China–Philippines South China Sea territorial disputes",
-      "id": "known-14",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "id": "known-15",
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "military_mobilisation",
@@ -188,8 +206,8 @@
       "target": "KOR",
       "severity": "medium",
       "headline": "North Korea–South Korea military standoff",
-      "id": "known-15",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "id": "known-16",
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "military_mobilisation",
@@ -197,8 +215,8 @@
       "target": "PAK",
       "severity": "medium",
       "headline": "India–Pakistan border tensions in Kashmir",
-      "id": "known-16",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "id": "known-17",
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "military_mobilisation",
@@ -206,8 +224,8 @@
       "target": "GEO",
       "severity": "medium",
       "headline": "Russia–Georgia tensions over occupied territories",
-      "id": "known-17",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "id": "known-18",
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "trade",
@@ -215,8 +233,8 @@
       "target": "USA",
       "severity": "medium",
       "headline": "US–China trade war and tariff escalation",
-      "id": "known-18",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "id": "known-19",
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "trade",
@@ -224,8 +242,8 @@
       "target": "RUS",
       "severity": "medium",
       "headline": "US-led economic sanctions on Russia",
-      "id": "known-19",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "id": "known-20",
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "trade",
@@ -233,8 +251,8 @@
       "target": "NOR",
       "severity": "low",
       "headline": "Germany–Norway energy corridor partnership",
-      "id": "known-20",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "id": "known-21",
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "trade",
@@ -242,8 +260,8 @@
       "target": "USA",
       "severity": "low",
       "headline": "Japan–US semiconductor supply chain agreement",
-      "id": "known-21",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "id": "known-22",
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "trade",
@@ -251,8 +269,8 @@
       "target": "RUS",
       "severity": "medium",
       "headline": "India–Russia oil and energy trade partnership",
-      "id": "known-22",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "id": "known-23",
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "trade",
@@ -260,8 +278,8 @@
       "target": "CHN",
       "severity": "medium",
       "headline": "Australia–China trade disputes over critical minerals",
-      "id": "known-23",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "id": "known-24",
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "trade",
@@ -269,8 +287,8 @@
       "target": "FRA",
       "severity": "low",
       "headline": "UK–EU post-Brexit trade friction",
-      "id": "known-24",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "id": "known-25",
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "trade",
@@ -278,8 +296,8 @@
       "target": "JPN",
       "severity": "low",
       "headline": "South Korea–Japan semiconductor export controls",
-      "id": "known-25",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "id": "known-26",
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "trade",
@@ -287,8 +305,8 @@
       "target": "CHN",
       "severity": "low",
       "headline": "Brazil–China commodity export corridor",
-      "id": "known-26",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "id": "known-27",
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "trade",
@@ -296,8 +314,8 @@
       "target": "IND",
       "severity": "low",
       "headline": "Saudi Arabia–India oil supply agreement",
-      "id": "known-27",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "id": "known-28",
+      "timestamp": "2026-12-08T23:44:36.077Z"
     },
     {
       "type": "trade",
@@ -305,8 +323,8 @@
       "target": "RUS",
       "severity": "medium",
       "headline": "Turkey–Russia energy and trade corridor",
-      "id": "known-28",
-      "timestamp": "2026-12-08T12:32:34.583Z"
+      "id": "known-29",
+      "timestamp": "2026-12-08T23:44:36.077Z"
     }
   ]
 }
