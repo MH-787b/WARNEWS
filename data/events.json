@@ -1,69 +1,87 @@
 {
-  "updated": "2026-12-17T22:44:02.852Z",
-  "count": 37,
+  "updated": "2026-12-18T01:47:54.347Z",
+  "count": 38,
   "events": [
     {
-      "id": "99a6e70f81736de44c813f3ac0a3329f",
+      "id": "4738d346b4fcfa9db49915ce185c6ae6",
       "type": "military_mobilisation",
-      "headline": "German Delegation Observes French Nuclear Raid Exercise for First Time",
-      "country": "FRA",
-      "target": null,
-      "timestamp": "2026-12-17 10:43:39",
-      "severity": "high"
-    },
-    {
-      "id": "0b7937bca89c44531dc283024d9567cf",
-      "type": "trade",
-      "headline": "Hundreds of trucks blocked in southern Yemen as conflict disrupts vital trade routes",
-      "country": "CHN",
-      "target": "YEM",
-      "timestamp": "2026-12-17 10:43:15",
-      "severity": "low"
-    },
-    {
-      "id": "51fef26e9704eac877dd84b8577dfcc0",
-      "type": "leadership_change",
-      "headline": "No longer just statistics: The Port Harcourt attack exposes a nation on edge",
-      "country": "NGA",
-      "target": "NER",
-      "timestamp": "2026-12-17 10:42:45",
+      "headline": "Recovered Corruption Funds to Support Ukraine’s Military",
+      "country": "UKR",
+      "target": "GBR",
+      "timestamp": "2026-12-17 13:46:49",
       "severity": "critical"
     },
     {
-      "id": "46f5df3daa6fd292de0064b403933ec4",
+      "id": "ae6fe00298563183b18cbef0418ee94b",
       "type": "diplomacy",
-      "headline": "Kushner, Witkoff Hold Talks With Ukraine, Russia on Holiday Truce Violations",
-      "country": "BLR",
-      "target": "UKR",
-      "timestamp": "2026-12-17 10:42:29",
-      "severity": "low"
-    },
-    {
-      "id": "bc8f26c49cabd0bcb27c5beb4788656b",
-      "type": "diplomacy",
-      "headline": "Who is Kamal Kishore Sharma, the Congress leader who was killed by the Lawrence gang for links to 1984 anti-Sikh riots",
-      "country": "IND",
-      "target": null,
-      "timestamp": "2026-12-17 10:42:29",
-      "severity": "critical"
-    },
-    {
-      "id": "33ddfc8134c66543fa6a6b2318ad53b7",
-      "type": "military_mobilisation",
-      "headline": "Operation Eastern Sentry: NATO’s Eastern Flank Air Defense Explained",
-      "country": "POL",
-      "target": "RUS",
-      "timestamp": "2026-12-17 10:42:13",
+      "headline": "George on Thursday: English Most Spoken Second Language, »We Will Not Take Orders,« Says Carney, Canada’s Spymaster Blames Iran for Synagogue Shootings, PETA Disrupts Radio City »Christmas Spectacular«",
+      "country": "CAN",
+      "target": "IRN",
+      "timestamp": "2026-12-17 13:46:24",
       "severity": "medium"
     },
     {
-      "id": "0bfb7caed6d86aab2cf38bab9d7f70a3",
+      "id": "f50680c126b5e5398fa66168d845be3b",
       "type": "leadership_change",
-      "headline": "Modi, Belgium PM Elevate Ties to Strategic Partnership",
+      "headline": "Modi meets Zelenskyy in Brussels: Pushes three-part initiative to de-escalate Russia-Ukraine war",
       "country": "IND",
-      "target": "BEL",
-      "timestamp": "2026-12-17 10:42:13",
+      "target": "UKR",
+      "timestamp": "2026-12-17 13:46:02",
+      "severity": "critical"
+    },
+    {
+      "id": "aeac0f782cf217dd60a40ba768e7c9b4",
+      "type": "military_mobilisation",
+      "headline": "Amnesty International Condemns US Troop Relocation to Civilian Areas During Iran Conflict",
+      "country": "IRN",
+      "target": "USA",
+      "timestamp": "2026-12-17 13:46:00",
+      "severity": "high"
+    },
+    {
+      "id": "18011fcff529fa9f2ce7e6fb00d248ae",
+      "type": "diplomacy",
+      "headline": "UAE candidate for UN chief named in Epstein emails over visit to private Abu Dhabi retreat",
+      "country": "IRN",
+      "target": "ARE",
+      "timestamp": "2026-12-17 13:45:38",
       "severity": "low"
+    },
+    {
+      "id": "2a9e949e93798f50e9962b30dfd8255f",
+      "type": "diplomacy",
+      "headline": "Kemp moves to fill key state posts before Democrats take power",
+      "country": "USA",
+      "target": null,
+      "timestamp": "2026-12-17 13:45:37",
+      "severity": "medium"
+    },
+    {
+      "id": "5a48a2c5b742912e0e9e37b9035915f1",
+      "type": "diplomacy",
+      "headline": "France investigates Russian pundit Fedorova over 'foreign influence' work",
+      "country": "FRA",
+      "target": "RUS",
+      "timestamp": "2026-12-17 13:45:09",
+      "severity": "medium"
+    },
+    {
+      "id": "d34e8bf56e0f3999f0d175852eb5afe4",
+      "type": "diplomacy",
+      "headline": "'Hostile activity' by European countries around Kaliningrad necessitates security measures: Russia",
+      "country": "TUR",
+      "target": "RUS",
+      "timestamp": "2026-12-17 13:45:05",
+      "severity": "high"
+    },
+    {
+      "id": "3d8c46d6aed3656a07e0c1fc152f0419",
+      "type": "trade",
+      "headline": "China protests trade pact between Japan and Taiwan",
+      "country": "IND",
+      "target": "TWN",
+      "timestamp": "2026-12-17 13:45:04",
+      "severity": "high"
     },
     {
       "type": "invasion",
@@ -72,7 +90,7 @@
       "severity": "critical",
       "headline": "Ongoing Russia–Ukraine armed conflict",
       "id": "known-0",
-      "timestamp": "2026-12-17T22:44:02.851Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "military_mobilisation",
@@ -81,7 +99,7 @@
       "severity": "critical",
       "headline": "Israel–Palestine military operations in Gaza",
       "id": "known-1",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "military_mobilisation",
@@ -90,7 +108,7 @@
       "severity": "high",
       "headline": "Israel–Hezbollah cross-border conflict in Lebanon",
       "id": "known-2",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "military_mobilisation",
@@ -99,7 +117,7 @@
       "severity": "high",
       "headline": "Israeli military strikes on targets in Syria",
       "id": "known-3",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "military_mobilisation",
@@ -108,7 +126,7 @@
       "severity": "high",
       "headline": "Israel–Houthi exchange of strikes via Yemen",
       "id": "known-4",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "military_mobilisation",
@@ -117,7 +135,7 @@
       "severity": "high",
       "headline": "Iran–Israel strategic military confrontation",
       "id": "known-5",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "military_mobilisation",
@@ -126,7 +144,7 @@
       "severity": "high",
       "headline": "US military operations and sanctions against Iran",
       "id": "known-6",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "military_mobilisation",
@@ -135,7 +153,7 @@
       "severity": "high",
       "headline": "US airstrikes on Houthi positions in Yemen",
       "id": "known-7",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "invasion",
@@ -144,7 +162,7 @@
       "severity": "critical",
       "headline": "Sudan civil war — RSF vs SAF armed conflict",
       "id": "known-8",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "invasion",
@@ -153,7 +171,7 @@
       "severity": "critical",
       "headline": "Myanmar civil war — junta vs resistance forces",
       "id": "known-9",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "military_mobilisation",
@@ -162,7 +180,7 @@
       "severity": "high",
       "headline": "Ethiopia–Eritrea border tensions persist",
       "id": "known-10",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "military_mobilisation",
@@ -171,7 +189,7 @@
       "severity": "high",
       "headline": "Somalia–Ethiopia tensions over Somaliland port deal",
       "id": "known-11",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "military_mobilisation",
@@ -180,7 +198,7 @@
       "severity": "high",
       "headline": "DR Congo–Rwanda conflict over M23 militia in eastern DRC",
       "id": "known-12",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "military_mobilisation",
@@ -189,7 +207,7 @@
       "severity": "medium",
       "headline": "Pakistan–Afghanistan cross-border military operations",
       "id": "known-13",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "military_mobilisation",
@@ -198,7 +216,7 @@
       "severity": "high",
       "headline": "China–Taiwan strait military posturing",
       "id": "known-14",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "military_mobilisation",
@@ -207,7 +225,7 @@
       "severity": "medium",
       "headline": "China–Philippines South China Sea territorial disputes",
       "id": "known-15",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "military_mobilisation",
@@ -216,7 +234,7 @@
       "severity": "medium",
       "headline": "North Korea–South Korea military standoff",
       "id": "known-16",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "military_mobilisation",
@@ -225,7 +243,7 @@
       "severity": "medium",
       "headline": "India–Pakistan border tensions in Kashmir",
       "id": "known-17",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "military_mobilisation",
@@ -234,7 +252,7 @@
       "severity": "medium",
       "headline": "Russia–Georgia tensions over occupied territories",
       "id": "known-18",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "trade",
@@ -243,7 +261,7 @@
       "severity": "medium",
       "headline": "US–China trade war and tariff escalation",
       "id": "known-19",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "trade",
@@ -252,7 +270,7 @@
       "severity": "medium",
       "headline": "US-led economic sanctions on Russia",
       "id": "known-20",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "trade",
@@ -261,7 +279,7 @@
       "severity": "low",
       "headline": "Germany–Norway energy corridor partnership",
       "id": "known-21",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "trade",
@@ -270,7 +288,7 @@
       "severity": "low",
       "headline": "Japan–US semiconductor supply chain agreement",
       "id": "known-22",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "trade",
@@ -279,7 +297,7 @@
       "severity": "medium",
       "headline": "India–Russia oil and energy trade partnership",
       "id": "known-23",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "trade",
@@ -288,7 +306,7 @@
       "severity": "medium",
       "headline": "Australia–China trade disputes over critical minerals",
       "id": "known-24",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "trade",
@@ -297,7 +315,7 @@
       "severity": "low",
       "headline": "UK–EU post-Brexit trade friction",
       "id": "known-25",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "trade",
@@ -306,7 +324,7 @@
       "severity": "low",
       "headline": "South Korea–Japan semiconductor export controls",
       "id": "known-26",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "trade",
@@ -315,7 +333,7 @@
       "severity": "low",
       "headline": "Brazil–China commodity export corridor",
       "id": "known-27",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     },
     {
       "type": "trade",
@@ -324,16 +342,7 @@
       "severity": "low",
       "headline": "Saudi Arabia–India oil supply agreement",
       "id": "known-28",
-      "timestamp": "2026-12-17T22:44:02.852Z"
-    },
-    {
-      "type": "trade",
-      "country": "TUR",
-      "target": "RUS",
-      "severity": "medium",
-      "headline": "Turkey–Russia energy and trade corridor",
-      "id": "known-29",
-      "timestamp": "2026-12-17T22:44:02.852Z"
+      "timestamp": "2026-12-18T01:47:54.347Z"
     }
   ]
 }
